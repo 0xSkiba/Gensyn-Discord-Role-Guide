@@ -1,5 +1,7 @@
 # Gensyn-Discord-Role-Guide
 
+Go to https://discord.gg/gensyn
+
 # The Swarm Role 
 
 - Need an active node
@@ -18,4 +20,7 @@ wget -O tg_role.sh https://raw.githubusercontent.com/VaniaHilkovets/GensynFix/ma
 - Return to our created bot and press /start
 - Insert the command received from Discord that it will provide, for example /verify 18TM2LTO into your bot
 
-# The Block Role 
+# The Block Role (Currently disabled)
+
+- Install and play Mincraft from this guide https://github.com/0xSkiba/Gensyn-Mincraft-Guide
+- After go to Discord channel and follow instructions https://discord.com/channels/852932483691577395/1397909075685146804/1403436609583579146
