@@ -10,7 +10,7 @@
 - Get your EOA address
 - Go to Discord and generate a command in the /link-telegram branch
 - Execute the command on any server: 
-wget -O tg_role.sh https://raw.githubusercontent.com/VaniaHilkovets/GensynFix/main/tg_role.sh && chmod +x tg_role.sh && ./tg_role.sh
+```bashwget -O tg_role.sh https://raw.githubusercontent.com/VaniaHilkovets/GensynFix/main/tg_role.sh && chmod +x tg_role.sh && ./tg_role.sh```
 
 - Insert the token, ID, and address in sequence
 - Return to our created bot and press /start
